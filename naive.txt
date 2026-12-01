@@ -2,6 +2,6 @@
 # profile-update-interval: 12
 
 naive+https://MyrY10ylyipSTfPm:LBzZDdtbb5M6ZFVe@ya.l4379.ru:8443#YandexNaive
-naive+https://eBgV0TJOHNl7Xhmq:dVWTWcsxPkH2MGtg@nuxt.l4379.ru#NuxtNaive
-naive+https://e86cc87365a15a3b032b68e4a20375fc:858c76a787350396042b5ce3c5f408ec@naptg.meldv.win#Play2Go
+naive+https://eBgV0TJOHNl7Xhmq:dVWTWcsxPkH2MGtg@nuxt.l4379.ru:443#NuxtNaive
+naive+https://e86cc87365a15a3b032b68e4a20375fc:858c76a787350396042b5ce3c5f408ec@naptg.meldv.win:443#Play2Go
 
