@@ -4,5 +4,5 @@
 naive+https://MyrY10ylyipSTfPm:LBzZDdtbb5M6ZFVe@ya.l4379.ru:8443#YandexNaive
 naive+https://eBgV0TJOHNl7Xhmq:dVWTWcsxPkH2MGtg@nuxt.l4379.ru:443#NuxtNaive
 
-tt://?AAECAQ1wdGcubWVsZHYud2luBQR1c2VyBhRGanIteTdkaDUtVHdxblhzTGc5YwIRcHRnLm1lbGR2Lndpbjo0NDMME1RydXN0VHVubmVsIFBsYXkyR28NHgcxLjEuMS4xDXRsczovLzguOC44LjgHOC44LjguOA#TrustTunnel Play2Go
+trusttunnel+https://user:Fjr-y7dh5-TwqnXsLg9c@ptg.meldv.win:443#TrustTunnel Play2Go
 
