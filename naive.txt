@@ -3,6 +3,7 @@
 
 naive+https://MyrY10ylyipSTfPm:LBzZDdtbb5M6ZFVe@ya.l4379.ru:8443#YandexNaive
 naive+https://eBgV0TJOHNl7Xhmq:dVWTWcsxPkH2MGtg@nuxt.l4379.ru:443#NuxtNaive
+naive+https://u08f2636337c031f67f89143d7c2744e5:pe81e51cd22367d1e1677c515ef348d55@na.meldv.win:8443#Play2Go Naive
 
 trusttunnel://user:Fjr-y7dh5-TwqnXsLg9c@ptg.meldv.win:443#TrustTunnel Play2Go
 
